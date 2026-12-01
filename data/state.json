@@ -26,7 +26,7 @@
    ]
   },
   "https://www.dohafestivalcity.com/home/whats-on/offers": {
-   "hash": "a1b3df754cec96ec51340a3b0712cfe03dba0ef1",
+   "hash": "d3362872e58ccd5d710ca09fd7bb4797115ab2df",
    "offer_ids": []
   },
   "https://www.placevendomeqatar.com/en": {
@@ -692,7 +692,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "last_checked_at": "2026-11-24 12:56 AST"
   },
   "55bc70ea196ac7e1": {
@@ -735,88 +735,6 @@
    "first_seen": "2026-10-15",
    "last_seen": "2026-11-21",
    "last_checked_at": "2026-11-21 22:17 AST"
-  },
-  "08dfed06886c042a": {
-   "store_name": "Mall promotion",
-   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 10 am to 11:30 am, 1 pm to 12 am Guest Information العربية Loading 0 % A Destination filled with Joy and happiness Where",
-   "title_ar": null,
-   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 10 am to 11:30 am, 1 pm to 12 am Guest Information العربية Loading 0 % A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A Destination f",
-   "discount_text": "0 %",
-   "promo_code": null,
-   "price": null,
-   "image": null,
-   "products": [
-    "Shopping Mall",
-    "Doha",
-    "Qatar",
-    "Place",
-    "Opening Soon"
-   ],
-   "has_terms": false,
-   "category": "Beauty",
-   "subcategory": "Skincare",
-   "tags": [],
-   "category_confidence": 0.9,
-   "needs_review": false,
-   "category_method": "rule",
-   "start_date": null,
-   "end_date": null,
-   "language": "ar",
-   "source_url": "https://www.placevendomeqatar.com/en",
-   "id": "08dfed06886c042a",
-   "mall_id": "place-vendome",
-   "mall_name": "Place Vendôme Qatar",
-   "seen_sources": [
-    "https://www.placevendomeqatar.com/en"
-   ],
-   "origin": "local_extractor",
-   "fingerprint": "38689c6956f976ab",
-   "locked_fields": [],
-   "verification": "auto_extracted",
-   "first_seen": "2026-10-16",
-   "last_seen": "2026-11-20",
-   "last_checked_at": "2026-11-20 10:18 AST"
-  },
-  "1b1aeca757008b22": {
-   "store_name": "Mall promotion",
-   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Open Now – 10 am to 11:30 am, 1 pm to 12 am Guest Information العربية Loading 0 % A Destination filled with Joy and happiness Where tim",
-   "title_ar": null,
-   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Open Now – 10 am to 11:30 am, 1 pm to 12 am Guest Information العربية Loading 0 % A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A Destination fille",
-   "discount_text": "0 %",
-   "promo_code": null,
-   "price": null,
-   "image": null,
-   "products": [
-    "Shopping Mall",
-    "Doha",
-    "Qatar",
-    "Place",
-    "Open Now"
-   ],
-   "has_terms": false,
-   "category": "Beauty",
-   "subcategory": "Skincare",
-   "tags": [],
-   "category_confidence": 0.9,
-   "needs_review": false,
-   "category_method": "rule",
-   "start_date": null,
-   "end_date": null,
-   "language": "ar",
-   "source_url": "https://www.placevendomeqatar.com/en",
-   "id": "1b1aeca757008b22",
-   "mall_id": "place-vendome",
-   "mall_name": "Place Vendôme Qatar",
-   "seen_sources": [
-    "https://www.placevendomeqatar.com/en"
-   ],
-   "origin": "local_extractor",
-   "fingerprint": "c64e894169851054",
-   "locked_fields": [],
-   "verification": "auto_extracted",
-   "first_seen": "2026-10-16",
-   "last_seen": "2026-11-20",
-   "last_checked_at": "2026-11-20 23:27 AST"
   },
   "b343f26f1cfda7cd": {
    "store_name": "Mall promotion",
@@ -979,7 +897,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "e3a5214c4de9061e": {
