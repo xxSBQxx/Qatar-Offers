@@ -36,7 +36,7 @@
    ]
   },
   "http://tawarmall.qa/": {
-   "hash": "375a6c695d0e1216962abea10b8916b77777e5a3",
+   "hash": "e9bf8533975c325796f61723ea5358880837ea14",
    "offer_ids": [
     "65d4d61cd4846868"
    ]
@@ -80,7 +80,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "f0f3f198817ae60c": {
@@ -118,7 +118,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "60bf3d430f9a6514": {
@@ -156,7 +156,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "a7af6d42c86b084b": {
@@ -194,7 +194,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "9232a6df4f30024d": {
@@ -232,7 +232,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "39638268d5ba745f": {
@@ -270,7 +270,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "b41765aa0f77707d": {
@@ -308,7 +308,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "4b55bc09b1acae73": {
@@ -346,7 +346,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "bfde9fa5e87df317": {
@@ -384,7 +384,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "f148102bc4f52b71": {
@@ -422,7 +422,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "d3d1ae2c1a14b6f9": {
@@ -460,7 +460,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "990dda28436e9186": {
@@ -498,7 +498,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "46f607e4520da517": {
@@ -536,7 +536,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "c7f71e29e4e06710": {
@@ -574,7 +574,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "5ac0b6cff221cb56": {
@@ -612,49 +612,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
-  },
-  "5f57172ee50d26eb": {
-   "store_name": "Mall promotion",
-   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 10 am to 12 am Guest Information العربية Loading 0 % A Destination filled with Joy and happiness Where time stands still",
-   "title_ar": null,
-   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 10 am to 12 am Guest Information العربية Loading 0 % A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A Destination filled with Joy and",
-   "discount_text": "0 %",
-   "promo_code": null,
-   "price": null,
-   "image": null,
-   "products": [
-    "Shopping Mall",
-    "Doha",
-    "Qatar",
-    "Place",
-    "Opening Soon"
-   ],
-   "has_terms": false,
-   "category": "Beauty",
-   "subcategory": "Skincare",
-   "tags": [],
-   "category_confidence": 0.9,
-   "needs_review": false,
-   "category_method": "rule",
-   "start_date": null,
-   "end_date": null,
-   "language": "ar",
-   "source_url": "https://www.placevendomeqatar.com/en",
-   "id": "5f57172ee50d26eb",
-   "mall_id": "place-vendome",
-   "mall_name": "Place Vendôme Qatar",
-   "seen_sources": [
-    "https://www.placevendomeqatar.com/en"
-   ],
-   "origin": "local_extractor",
-   "fingerprint": "cc448bf1b7c52df5",
-   "locked_fields": [],
-   "verification": "auto_extracted",
-   "first_seen": "2026-10-15",
-   "last_seen": "2026-11-21",
-   "last_checked_at": "2026-11-21 10:10 AST"
   },
   "65d4d61cd4846868": {
    "store_name": "Mall promotion",
@@ -692,49 +651,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-01",
-   "last_checked_at": "2026-11-24 12:56 AST"
-  },
-  "55bc70ea196ac7e1": {
-   "store_name": "Mall promotion",
-   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Open Now – 10 am to 12 am Guest Information العربية Loading 0 % A Destination filled with Joy and happiness Where time stands still and",
-   "title_ar": null,
-   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Open Now – 10 am to 12 am Guest Information العربية Loading 0 % A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A Destination filled with Joy and hap",
-   "discount_text": "0 %",
-   "promo_code": null,
-   "price": null,
-   "image": null,
-   "products": [
-    "Shopping Mall",
-    "Doha",
-    "Qatar",
-    "Place",
-    "Open Now"
-   ],
-   "has_terms": false,
-   "category": "Beauty",
-   "subcategory": "Skincare",
-   "tags": [],
-   "category_confidence": 0.9,
-   "needs_review": false,
-   "category_method": "rule",
-   "start_date": null,
-   "end_date": null,
-   "language": "ar",
-   "source_url": "https://www.placevendomeqatar.com/en",
-   "id": "55bc70ea196ac7e1",
-   "mall_id": "place-vendome",
-   "mall_name": "Place Vendôme Qatar",
-   "seen_sources": [
-    "https://www.placevendomeqatar.com/en"
-   ],
-   "origin": "local_extractor",
-   "fingerprint": "618ba47e1f1aacf0",
-   "locked_fields": [],
-   "verification": "auto_extracted",
-   "first_seen": "2026-10-15",
-   "last_seen": "2026-11-21",
-   "last_checked_at": "2026-11-21 22:17 AST"
+   "last_seen": "2026-12-02",
+   "last_checked_at": "2026-12-02 05:33 AST"
   },
   "b343f26f1cfda7cd": {
    "store_name": "Mall promotion",
@@ -897,7 +815,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "last_checked_at": "2026-11-30 11:25 AST"
   },
   "e3a5214c4de9061e": {
