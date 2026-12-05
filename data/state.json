@@ -30,9 +30,9 @@
    "offer_ids": []
   },
   "https://www.placevendomeqatar.com/en": {
-   "hash": "5a0989e0a77ee8a87d18272530e96b244b43838e",
+   "hash": "77f81af9d36f7f58ce3141b6bfe17a14b74f075d",
    "offer_ids": [
-    "e05fec033b7f44cb"
+    "e56c7d6badc36e3a"
    ]
   },
   "http://tawarmall.qa/": {
@@ -651,49 +651,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "last_checked_at": "2026-12-02 05:33 AST"
-  },
-  "b343f26f1cfda7cd": {
-   "store_name": "Mall promotion",
-   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 10 am to 11 pm Guest Information العربية Loading 0 % A Destination filled with Joy and happiness Where time stands still",
-   "title_ar": null,
-   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 10 am to 11 pm Guest Information العربية Loading 0 % A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A Destination filled with Joy and",
-   "discount_text": "0 %",
-   "promo_code": null,
-   "price": null,
-   "image": null,
-   "products": [
-    "Shopping Mall",
-    "Doha",
-    "Qatar",
-    "Place",
-    "Opening Soon"
-   ],
-   "has_terms": false,
-   "category": "Beauty",
-   "subcategory": "Skincare",
-   "tags": [],
-   "category_confidence": 0.9,
-   "needs_review": false,
-   "category_method": "rule",
-   "start_date": null,
-   "end_date": null,
-   "language": "ar",
-   "source_url": "https://www.placevendomeqatar.com/en",
-   "id": "b343f26f1cfda7cd",
-   "mall_id": "place-vendome",
-   "mall_name": "Place Vendôme Qatar",
-   "seen_sources": [
-    "https://www.placevendomeqatar.com/en"
-   ],
-   "origin": "local_extractor",
-   "fingerprint": "e89087168325b177",
-   "locked_fields": [],
-   "verification": "auto_extracted",
-   "first_seen": "2026-10-18",
-   "last_seen": "2026-11-24",
-   "last_checked_at": "2026-11-23 10:41 AST"
   },
   "4582288a73e524dd": {
    "store_name": "Mall promotion",
@@ -938,8 +897,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
-   "last_checked_at": "2026-11-28 10:51 AST"
+   "last_seen": "2026-12-05",
+   "last_checked_at": "2026-12-05 10:48 AST"
   },
   "80852b1b49bf7f59": {
    "store_name": "Mall promotion",
