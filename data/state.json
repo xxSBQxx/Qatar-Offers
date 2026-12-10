@@ -40,9 +40,9 @@
    "offer_ids": []
   },
   "https://www.placevendomeqatar.com/en": {
-   "hash": "e0f37f1cbe96658549e99a787620253f720ddba4",
+   "hash": "c8e4feaa8a4c056dcda3687c1b20d7398fb16baa",
    "offer_ids": [
-    "e3a5214c4de9061e"
+    "ef2fc45a1c9529b4"
    ]
   },
   "http://tawarmall.qa/": {
@@ -90,7 +90,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "f0f3f198817ae60c": {
@@ -128,7 +128,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "60bf3d430f9a6514": {
@@ -166,7 +166,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "a7af6d42c86b084b": {
@@ -204,7 +204,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "9232a6df4f30024d": {
@@ -242,7 +242,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "39638268d5ba745f": {
@@ -280,7 +280,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "b41765aa0f77707d": {
@@ -318,7 +318,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "4b55bc09b1acae73": {
@@ -356,7 +356,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "bfde9fa5e87df317": {
@@ -394,7 +394,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "f148102bc4f52b71": {
@@ -432,7 +432,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "d3d1ae2c1a14b6f9": {
@@ -470,7 +470,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "990dda28436e9186": {
@@ -508,7 +508,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "46f607e4520da517": {
@@ -546,7 +546,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "c7f71e29e4e06710": {
@@ -584,7 +584,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "5ac0b6cff221cb56": {
@@ -622,7 +622,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "65d4d61cd4846868": {
@@ -661,7 +661,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-02 05:33 AST"
   },
   "4582288a73e524dd": {
@@ -948,7 +948,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "99176b60e6b9ffa4": {
@@ -989,7 +989,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "c46f0941d653cbeb": {
@@ -1030,7 +1030,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "436b46e97e7003b5": {
@@ -1071,7 +1071,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "bdc22bd9885b0e98": {
@@ -1112,7 +1112,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "4d6b9a5d82480619": {
@@ -1153,7 +1153,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "e92046b45934e0df": {
@@ -1194,7 +1194,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "0996925c143a3fa7": {
@@ -1235,7 +1235,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
   },
   "2036dbfb7b6722b1": {
@@ -1276,8 +1276,49 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-10 06:04 AST"
+  },
+  "ef2fc45a1c9529b4": {
+   "store_name": "Mall promotion",
+   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Open Now – 10 am to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happiness Where time stan",
+   "title_ar": null,
+   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Open Now – 10 am to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A Destination filled with",
+   "discount_text": "0 %",
+   "promo_code": null,
+   "price": null,
+   "image": null,
+   "products": [
+    "Shopping Mall",
+    "Doha",
+    "Qatar",
+    "Place",
+    "Open Now"
+   ],
+   "has_terms": false,
+   "category": "Beauty",
+   "subcategory": "Skincare",
+   "tags": [],
+   "category_confidence": 0.9,
+   "needs_review": false,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "ar",
+   "source_url": "https://www.placevendomeqatar.com/en",
+   "id": "ef2fc45a1c9529b4",
+   "mall_id": "place-vendome",
+   "mall_name": "Place Vendôme Qatar",
+   "seen_sources": [
+    "https://www.placevendomeqatar.com/en"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "dba933d10be59648",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "last_checked_at": "2026-12-11 01:47 AST"
   }
  },
  "classifications": {
@@ -1584,6 +1625,14 @@
    "confidence": 0.15,
    "method": "rule",
    "needs_review": true
+  },
+  "bfe83226450635de371c": {
+   "category": "Beauty",
+   "subcategory": "Skincare",
+   "tags": [],
+   "confidence": 0.9,
+   "method": "rule",
+   "needs_review": false
   }
  }
 }
