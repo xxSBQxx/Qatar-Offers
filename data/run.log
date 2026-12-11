@@ -4762,3 +4762,37 @@
 2026-12-10 22:47:53,643 INFO done: 32 live offers, 0 new images read, 0 AI calls used, 3 page/image errors
 2026-12-10 22:47:53,643 WARNING No search provider configured (set GOOGLE_CSE_API_KEY+GOOGLE_CSE_CX, BING_SEARCH_KEY, or SERPAPI_KEY) -- discovery cannot run. This is expected until the project owner provisions one; see START_HERE.md.
 2026-12-10 22:47:53,643 INFO discovery run: 0 candidates in queue (0 new)
+2026-12-11 15:08:49,959 INFO done: 1 live offers, 0 new images read, 0 AI calls used, 0 page/image errors
+2026-12-11 15:08:49,960 WARNING No search provider configured (set GOOGLE_CSE_API_KEY+GOOGLE_CSE_CX, BING_SEARCH_KEY, or SERPAPI_KEY) -- discovery cannot run. This is expected until the project owner provisions one; see START_HERE.md.
+2026-12-11 15:08:49,960 INFO discovery run: 0 candidates in queue (0 new)
+2026-12-11 15:08:49,961 INFO done: 1 live offers, 0 new images read, 0 AI calls used, 0 page/image errors
+2026-12-11 15:08:49,961 WARNING No search provider configured (set GOOGLE_CSE_API_KEY+GOOGLE_CSE_CX, BING_SEARCH_KEY, or SERPAPI_KEY) -- discovery cannot run. This is expected until the project owner provisions one; see START_HERE.md.
+2026-12-11 15:08:49,961 INFO discovery run: 0 candidates in queue (0 new)
+2026-12-11 15:08:49,963 INFO done: 1 live offers, 0 new images read, 0 AI calls used, 0 page/image errors
+2026-12-11 15:08:49,963 WARNING No search provider configured (set GOOGLE_CSE_API_KEY+GOOGLE_CSE_CX, BING_SEARCH_KEY, or SERPAPI_KEY) -- discovery cannot run. This is expected until the project owner provisions one; see START_HERE.md.
+2026-12-11 15:08:49,963 INFO discovery run: 0 candidates in queue (0 new)
+2026-12-11 15:08:49,963 WARNING fetch retry 1/3 for https://example.test/flaky in 2s (transient)
+2026-12-11 15:08:49,963 WARNING fetch retry 2/3 for https://example.test/flaky in 4s (transient)
+2026-12-11 15:08:49,964 WARNING robots.txt disallows fetching https://example.test/disallowed/page -- skipping, not bypassing
+2026-12-11 15:08:49,964 WARNING No search provider configured (set GOOGLE_CSE_API_KEY+GOOGLE_CSE_CX, BING_SEARCH_KEY, or SERPAPI_KEY) -- discovery cannot run. This is expected until the project owner provisions one; see START_HERE.md.
+2026-12-11 15:08:49,964 WARNING No search provider configured (set GOOGLE_CSE_API_KEY+GOOGLE_CSE_CX, BING_SEARCH_KEY, or SERPAPI_KEY) -- discovery cannot run. This is expected until the project owner provisions one; see START_HERE.md.
+2026-12-11 15:08:49,964 INFO discovery run: 0 candidates in queue (0 new)
+2026-12-11 15:08:51,466 INFO done: 0 live offers, 0 new images read, 0 AI calls used, 0 page/image errors
+2026-12-11 15:08:51,466 WARNING No search provider configured (set GOOGLE_CSE_API_KEY+GOOGLE_CSE_CX, BING_SEARCH_KEY, or SERPAPI_KEY) -- discovery cannot run. This is expected until the project owner provisions one; see START_HERE.md.
+2026-12-11 15:08:51,466 INFO discovery run: 0 candidates in queue (0 new)
+2026-12-11 15:08:51,466 ERROR skip page https://example.test/moq: simulated transient network failure
+2026-12-11 15:08:51,467 INFO done: 0 live offers, 0 new images read, 0 AI calls used, 1 page/image errors
+2026-12-11 15:08:51,467 WARNING No search provider configured (set GOOGLE_CSE_API_KEY+GOOGLE_CSE_CX, BING_SEARCH_KEY, or SERPAPI_KEY) -- discovery cannot run. This is expected until the project owner provisions one; see START_HERE.md.
+2026-12-11 15:08:51,467 INFO discovery run: 0 candidates in queue (0 new)
+2026-12-11 15:09:06,387 WARNING robots.txt unreadable for https://www.villaggioqatar.com (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>) -- treating as allow-all per RFC default
+2026-12-11 15:09:06,930 WARNING fetch retry 1/3 for https://www.villaggioqatar.com/en in 2s (HTTPSConnectionPool(host='www.villaggioqatar.com', port=443): Max retries exceeded with url: /en (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))))
+2026-12-11 15:09:09,480 WARNING fetch retry 2/3 for https://www.villaggioqatar.com/en in 4s (HTTPSConnectionPool(host='www.villaggioqatar.com', port=443): Max retries exceeded with url: /en (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))))
+2026-12-11 15:09:14,112 ERROR fetch failed after 3 attempts: https://www.villaggioqatar.com/en (HTTPSConnectionPool(host='www.villaggioqatar.com', port=443): Max retries exceeded with url: /en (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))))
+2026-12-11 15:09:14,112 ERROR skip page https://www.villaggioqatar.com/en: HTTPSConnectionPool(host='www.villaggioqatar.com', port=443): Max retries exceeded with url: /en (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))
+2026-12-11 15:09:14,238 WARNING robots.txt disallows fetching https://citycenterdoha.com/brands-for-less/ -- skipping, not bypassing
+2026-12-11 15:09:14,238 WARNING skip page https://citycenterdoha.com/brands-for-less/: robots.txt disallows fetching https://citycenterdoha.com/brands-for-less/
+2026-12-11 15:09:18,491 WARNING robots.txt disallows fetching https://www.lagoonamall.com -- skipping, not bypassing
+2026-12-11 15:09:18,491 WARNING skip page https://www.lagoonamall.com: robots.txt disallows fetching https://www.lagoonamall.com
+2026-12-11 15:09:20,519 INFO done: 33 live offers, 0 new images read, 0 AI calls used, 3 page/image errors
+2026-12-11 15:09:20,519 WARNING No search provider configured (set GOOGLE_CSE_API_KEY+GOOGLE_CSE_CX, BING_SEARCH_KEY, or SERPAPI_KEY) -- discovery cannot run. This is expected until the project owner provisions one; see START_HERE.md.
+2026-12-11 15:09:20,520 INFO discovery run: 0 candidates in queue (0 new)
