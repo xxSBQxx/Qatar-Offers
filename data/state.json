@@ -2,7 +2,7 @@
  "version": 2,
  "pages": {
   "https://www.mallofqatar.com.qa/en/whats-new": {
-   "hash": "ea4a504ee72d79c08d8fa3de063dbc0a126f8931",
+   "hash": "2659394085718b0b6df41dfbb3b7b7990096de29",
    "offer_ids": [
     "89672afb9a708c28",
     "99176b60e6b9ffa4",
@@ -40,9 +40,9 @@
    "offer_ids": []
   },
   "https://www.placevendomeqatar.com/en": {
-   "hash": "07e598919852598b1078e14ed37f302caef7d010",
+   "hash": "aee5b2b058a78172a9cdbd6a498017afe476c428",
    "offer_ids": [
-    "4582288a73e524dd"
+    "4c47c17c9c1a29e4"
    ]
   },
   "http://tawarmall.qa/": {
@@ -661,7 +661,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "last_checked_at": "2026-12-02 05:33 AST"
   },
   "4582288a73e524dd": {
@@ -743,8 +743,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-13",
-   "last_checked_at": "2026-12-13 07:28 AST"
+   "last_seen": "2026-12-16",
+   "last_checked_at": "2026-12-16 11:35 AST"
   },
   "e3a5214c4de9061e": {
    "store_name": "Mall promotion",
@@ -787,88 +787,6 @@
    "last_seen": "2026-12-12",
    "last_checked_at": "2026-12-12 12:37 AST"
   },
-  "e56c7d6badc36e3a": {
-   "store_name": "Mall promotion",
-   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 12 am to 2 am, 10 am to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happin",
-   "title_ar": null,
-   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 12 am to 2 am, 10 am to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A Dest",
-   "discount_text": "0 %",
-   "promo_code": null,
-   "price": null,
-   "image": null,
-   "products": [
-    "Shopping Mall",
-    "Doha",
-    "Qatar",
-    "Place",
-    "Opening Soon"
-   ],
-   "has_terms": false,
-   "category": "Beauty",
-   "subcategory": "Skincare",
-   "tags": [],
-   "category_confidence": 0.9,
-   "needs_review": false,
-   "category_method": "rule",
-   "start_date": null,
-   "end_date": null,
-   "language": "ar",
-   "source_url": "https://www.placevendomeqatar.com/en",
-   "id": "e56c7d6badc36e3a",
-   "mall_id": "place-vendome",
-   "mall_name": "Place Vendôme Qatar",
-   "seen_sources": [
-    "https://www.placevendomeqatar.com/en"
-   ],
-   "origin": "local_extractor",
-   "fingerprint": "88243bf50636aba8",
-   "locked_fields": [],
-   "verification": "auto_extracted",
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-05",
-   "last_checked_at": "2026-12-05 10:48 AST"
-  },
-  "80852b1b49bf7f59": {
-   "store_name": "Mall promotion",
-   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Open Now – 12 am to 2 am, 10 am to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happiness",
-   "title_ar": null,
-   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Open Now – 12 am to 2 am, 10 am to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A Destinat",
-   "discount_text": "0 %",
-   "promo_code": null,
-   "price": null,
-   "image": null,
-   "products": [
-    "Shopping Mall",
-    "Doha",
-    "Qatar",
-    "Place",
-    "Open Now"
-   ],
-   "has_terms": false,
-   "category": "Beauty",
-   "subcategory": "Skincare",
-   "tags": [],
-   "category_confidence": 0.9,
-   "needs_review": false,
-   "category_method": "rule",
-   "start_date": null,
-   "end_date": null,
-   "language": "ar",
-   "source_url": "https://www.placevendomeqatar.com/en",
-   "id": "80852b1b49bf7f59",
-   "mall_id": "place-vendome",
-   "mall_name": "Place Vendôme Qatar",
-   "seen_sources": [
-    "https://www.placevendomeqatar.com/en"
-   ],
-   "origin": "local_extractor",
-   "fingerprint": "6efd461953f5fc02",
-   "locked_fields": [],
-   "verification": "auto_extracted",
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-05",
-   "last_checked_at": "2026-12-05 23:31 AST"
-  },
   "89672afb9a708c28": {
    "store_name": "Mall promotion",
    "title": "Mega Sale Oct 28 – Oct 31, 2026 Mall of Qatar · 28–31 October 2026 Mega Sale Is Back 20–80% OFF 120+ Brands 4 Days Only Open Until 2:00 AM · Thu & Fri Mega Sale Is Back at Mall of",
@@ -907,8 +825,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
-   "last_checked_at": "2026-12-14 17:09 AST"
+   "last_seen": "2026-12-16",
+   "last_checked_at": "2026-12-16 11:35 AST"
   },
   "99176b60e6b9ffa4": {
    "store_name": "Mall promotion",
@@ -948,8 +866,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
-   "last_checked_at": "2026-12-14 17:09 AST"
+   "last_seen": "2026-12-16",
+   "last_checked_at": "2026-12-16 11:35 AST"
   },
   "c46f0941d653cbeb": {
    "store_name": "Mall promotion",
@@ -989,8 +907,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
-   "last_checked_at": "2026-12-14 17:09 AST"
+   "last_seen": "2026-12-16",
+   "last_checked_at": "2026-12-16 11:35 AST"
   },
   "436b46e97e7003b5": {
    "store_name": "Mall promotion",
@@ -1030,8 +948,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
-   "last_checked_at": "2026-12-14 17:09 AST"
+   "last_seen": "2026-12-16",
+   "last_checked_at": "2026-12-16 11:35 AST"
   },
   "bdc22bd9885b0e98": {
    "store_name": "Mall promotion",
@@ -1071,8 +989,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
-   "last_checked_at": "2026-12-14 17:09 AST"
+   "last_seen": "2026-12-16",
+   "last_checked_at": "2026-12-16 11:35 AST"
   },
   "4d6b9a5d82480619": {
    "store_name": "Mall promotion",
@@ -1112,8 +1030,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
-   "last_checked_at": "2026-12-14 17:09 AST"
+   "last_seen": "2026-12-16",
+   "last_checked_at": "2026-12-16 11:35 AST"
   },
   "e92046b45934e0df": {
    "store_name": "Mall promotion",
@@ -1153,8 +1071,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
-   "last_checked_at": "2026-12-14 17:09 AST"
+   "last_seen": "2026-12-16",
+   "last_checked_at": "2026-12-16 11:35 AST"
   },
   "0996925c143a3fa7": {
    "store_name": "Mall promotion",
@@ -1194,8 +1112,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
-   "last_checked_at": "2026-12-14 17:09 AST"
+   "last_seen": "2026-12-16",
+   "last_checked_at": "2026-12-16 11:35 AST"
   },
   "2036dbfb7b6722b1": {
    "store_name": "Mall promotion",
@@ -1235,8 +1153,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-15",
-   "last_checked_at": "2026-12-14 17:09 AST"
+   "last_seen": "2026-12-16",
+   "last_checked_at": "2026-12-16 11:35 AST"
   },
   "ef2fc45a1c9529b4": {
    "store_name": "Mall promotion",
