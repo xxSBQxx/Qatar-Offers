@@ -2,7 +2,7 @@
  "version": 2,
  "pages": {
   "https://www.mallofqatar.com.qa/en/whats-new": {
-   "hash": "d31812fa4a40d20d5ce6b42e442952bb1a00dc12",
+   "hash": "8c9832ec107b7d0bc87df0222b55f19de6508f4d",
    "offer_ids": [
     "89672afb9a708c28",
     "99176b60e6b9ffa4",
@@ -40,9 +40,9 @@
    "offer_ids": []
   },
   "https://www.placevendomeqatar.com/en": {
-   "hash": "07e598919852598b1078e14ed37f302caef7d010",
+   "hash": "e0f37f1cbe96658549e99a787620253f720ddba4",
    "offer_ids": [
-    "4582288a73e524dd"
+    "e3a5214c4de9061e"
    ]
   },
   "http://tawarmall.qa/": {
@@ -784,8 +784,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-12",
-   "last_checked_at": "2026-12-12 12:37 AST"
+   "last_seen": "2026-12-17",
+   "last_checked_at": "2026-12-17 08:54 AST"
   },
   "89672afb9a708c28": {
    "store_name": "Mall promotion",
@@ -826,7 +826,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-17",
-   "last_checked_at": "2026-12-17 00:05 AST"
+   "last_checked_at": "2026-12-17 08:54 AST"
   },
   "99176b60e6b9ffa4": {
    "store_name": "Mall promotion",
@@ -867,7 +867,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-17",
-   "last_checked_at": "2026-12-17 00:05 AST"
+   "last_checked_at": "2026-12-17 08:54 AST"
   },
   "c46f0941d653cbeb": {
    "store_name": "Mall promotion",
@@ -908,7 +908,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-17",
-   "last_checked_at": "2026-12-17 00:05 AST"
+   "last_checked_at": "2026-12-17 08:54 AST"
   },
   "436b46e97e7003b5": {
    "store_name": "Mall promotion",
@@ -949,7 +949,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-17",
-   "last_checked_at": "2026-12-17 00:05 AST"
+   "last_checked_at": "2026-12-17 08:54 AST"
   },
   "bdc22bd9885b0e98": {
    "store_name": "Mall promotion",
@@ -990,7 +990,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-17",
-   "last_checked_at": "2026-12-17 00:05 AST"
+   "last_checked_at": "2026-12-17 08:54 AST"
   },
   "4d6b9a5d82480619": {
    "store_name": "Mall promotion",
@@ -1031,7 +1031,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-17",
-   "last_checked_at": "2026-12-17 00:05 AST"
+   "last_checked_at": "2026-12-17 08:54 AST"
   },
   "e92046b45934e0df": {
    "store_name": "Mall promotion",
@@ -1072,7 +1072,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-17",
-   "last_checked_at": "2026-12-17 00:05 AST"
+   "last_checked_at": "2026-12-17 08:54 AST"
   },
   "0996925c143a3fa7": {
    "store_name": "Mall promotion",
@@ -1113,7 +1113,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-17",
-   "last_checked_at": "2026-12-17 00:05 AST"
+   "last_checked_at": "2026-12-17 08:54 AST"
   },
   "2036dbfb7b6722b1": {
    "store_name": "Mall promotion",
@@ -1154,7 +1154,7 @@
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-17",
-   "last_checked_at": "2026-12-17 00:05 AST"
+   "last_checked_at": "2026-12-17 08:54 AST"
   },
   "ef2fc45a1c9529b4": {
    "store_name": "Mall promotion",
