@@ -40,9 +40,9 @@
    "offer_ids": []
   },
   "https://www.placevendomeqatar.com/en": {
-   "hash": "c8e4feaa8a4c056dcda3687c1b20d7398fb16baa",
+   "hash": "dfb2258c9e63fd7a005c76be596fcae31b0353f7",
    "offer_ids": [
-    "ef2fc45a1c9529b4"
+    "a1077a9d5b94018a"
    ]
   },
   "http://tawarmall.qa/": {
@@ -1237,6 +1237,47 @@
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-11",
    "last_checked_at": "2026-12-11 18:08 AST"
+  },
+  "a1077a9d5b94018a": {
+   "store_name": "Mall promotion",
+   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 10 am to 11:30 am, 1 pm to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and hap",
+   "title_ar": null,
+   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 10 am to 11:30 am, 1 pm to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A D",
+   "discount_text": "0 %",
+   "promo_code": null,
+   "price": null,
+   "image": null,
+   "products": [
+    "Shopping Mall",
+    "Doha",
+    "Qatar",
+    "Place",
+    "Opening Soon"
+   ],
+   "has_terms": false,
+   "category": "Beauty",
+   "subcategory": "Skincare",
+   "tags": [],
+   "category_confidence": 0.9,
+   "needs_review": false,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "ar",
+   "source_url": "https://www.placevendomeqatar.com/en",
+   "id": "a1077a9d5b94018a",
+   "mall_id": "place-vendome",
+   "mall_name": "Place Vendôme Qatar",
+   "seen_sources": [
+    "https://www.placevendomeqatar.com/en"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "978a063bb395e61b",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "last_checked_at": "2026-12-18 08:25 AST"
   }
  },
  "classifications": {
@@ -1553,6 +1594,14 @@
    "needs_review": false
   },
   "aee42d4c1a3c244bb84e": {
+   "category": "Beauty",
+   "subcategory": "Skincare",
+   "tags": [],
+   "confidence": 0.9,
+   "method": "rule",
+   "needs_review": false
+  },
+  "822eec5572e7082c09d9": {
    "category": "Beauty",
    "subcategory": "Skincare",
    "tags": [],
