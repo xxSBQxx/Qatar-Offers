@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18 15:48 AST",
+ "updated": "2026-12-19 01:00 AST",
  "timezone": "Asia/Qatar",
  "status": [
   {
    "id": "mall-of-qatar",
-   "checked_at": "2026-12-18 15:48 AST",
+   "checked_at": "2026-12-19 01:00 AST",
    "sources": [
     {
      "title": "www.mallofqatar.com.qa/en/whats-new",
@@ -20,7 +20,7 @@
   },
   {
    "id": "doha-festival-city",
-   "checked_at": "2026-12-18 15:48 AST",
+   "checked_at": "2026-12-19 01:00 AST",
    "sources": [
     {
      "title": "www.dohafestivalcity.com/home/whats-on/offers",
@@ -31,28 +31,22 @@
   },
   {
    "id": "place-vendome",
-   "checked_at": "2026-12-18 15:48 AST",
-   "sources": [
-    {
-     "title": "www.placevendomeqatar.com/en",
-     "url": "https://www.placevendomeqatar.com/en",
-     "rendered": false
-    }
-   ]
+   "checked_at": "2026-12-19 01:00 AST",
+   "sources": []
   },
   {
    "id": "villaggio",
-   "checked_at": "2026-12-18 15:48 AST",
+   "checked_at": "2026-12-19 01:00 AST",
    "sources": []
   },
   {
    "id": "city-center",
-   "checked_at": "2026-12-18 15:48 AST",
+   "checked_at": "2026-12-19 01:00 AST",
    "sources": []
   },
   {
    "id": "ezdan-mall",
-   "checked_at": "2026-12-18 15:48 AST",
+   "checked_at": "2026-12-19 01:00 AST",
    "sources": [
     {
      "title": "gharrafa.ezdanmall.qa/promotions",
@@ -73,12 +67,12 @@
   },
   {
    "id": "lagoona-mall",
-   "checked_at": "2026-12-18 15:48 AST",
+   "checked_at": "2026-12-19 01:00 AST",
    "sources": []
   },
   {
    "id": "tawar-mall",
-   "checked_at": "2026-12-18 15:48 AST",
+   "checked_at": "2026-12-19 01:00 AST",
    "sources": [
     {
      "title": "tawarmall.qa/",
@@ -89,6 +83,11 @@
   }
  ],
  "errors": [
+  {
+   "mall": "place-vendome",
+   "url": "https://www.placevendomeqatar.com/en",
+   "error": "HTTPSConnectionPool(host='www.placevendomeqatar.com', port=443): Max retries exceeded with url: /en (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.placevendomeqatar.com', port=443) at 0x7f3"
+  },
   {
    "mall": "villaggio",
    "url": "https://www.villaggioqatar.com/en",
@@ -130,7 +129,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -165,7 +164,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -200,7 +199,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -235,7 +234,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -270,7 +269,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -305,7 +304,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -340,7 +339,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -375,7 +374,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -410,7 +409,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -445,7 +444,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -480,7 +479,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -515,7 +514,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -550,7 +549,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -585,7 +584,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -620,7 +619,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -808,7 +807,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -846,7 +845,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -884,7 +883,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -922,7 +921,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -960,7 +959,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -998,7 +997,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -1036,7 +1035,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -1074,7 +1073,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -1112,7 +1111,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-18 15:48 AST",
+   "last_checked_at": "2026-12-19 01:00 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
