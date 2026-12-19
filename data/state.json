@@ -2,7 +2,7 @@
  "version": 2,
  "pages": {
   "https://www.mallofqatar.com.qa/en/whats-new": {
-   "hash": "e6a7a98ac56eea89e33abff6c15e0393944c1c0a",
+   "hash": "e28428a988cde916f092fa11ac175173186de6de",
    "offer_ids": [
     "89672afb9a708c28",
     "99176b60e6b9ffa4",
@@ -660,7 +660,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "last_checked_at": "2026-12-02 05:33 AST"
   },
   "4582288a73e524dd": {
@@ -824,8 +824,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
-   "last_checked_at": "2026-12-19 20:07 AST"
+   "last_seen": "2026-12-20",
+   "last_checked_at": "2026-12-20 00:20 AST"
   },
   "99176b60e6b9ffa4": {
    "store_name": "Mall promotion",
@@ -865,8 +865,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
-   "last_checked_at": "2026-12-19 20:07 AST"
+   "last_seen": "2026-12-20",
+   "last_checked_at": "2026-12-20 00:20 AST"
   },
   "c46f0941d653cbeb": {
    "store_name": "Mall promotion",
@@ -906,8 +906,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
-   "last_checked_at": "2026-12-19 20:07 AST"
+   "last_seen": "2026-12-20",
+   "last_checked_at": "2026-12-20 00:20 AST"
   },
   "436b46e97e7003b5": {
    "store_name": "Mall promotion",
@@ -947,8 +947,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
-   "last_checked_at": "2026-12-19 20:07 AST"
+   "last_seen": "2026-12-20",
+   "last_checked_at": "2026-12-20 00:20 AST"
   },
   "bdc22bd9885b0e98": {
    "store_name": "Mall promotion",
@@ -988,8 +988,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
-   "last_checked_at": "2026-12-19 20:07 AST"
+   "last_seen": "2026-12-20",
+   "last_checked_at": "2026-12-20 00:20 AST"
   },
   "4d6b9a5d82480619": {
    "store_name": "Mall promotion",
@@ -1029,8 +1029,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
-   "last_checked_at": "2026-12-19 20:07 AST"
+   "last_seen": "2026-12-20",
+   "last_checked_at": "2026-12-20 00:20 AST"
   },
   "e92046b45934e0df": {
    "store_name": "Mall promotion",
@@ -1070,14 +1070,14 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
-   "last_checked_at": "2026-12-19 20:07 AST"
+   "last_seen": "2026-12-20",
+   "last_checked_at": "2026-12-20 00:20 AST"
   },
   "0996925c143a3fa7": {
    "store_name": "Mall promotion",
    "title": "Aug 01 – Aug 31, 2026 Back to School Offer Adults Go Free! Bring the whole family to KidzMondo Doha at Mall of Qatar — kids play, parents enter free. Adult Ticket QAR 90 → FREE Off",
    "title_ar": null,
-   "description": "Aug 01 – Aug 31, 2026 Back to School Offer Adults Go Free! Bring the whole family to KidzMondo Doha at Mall of Qatar — kids play, parents enter free. Adult Ticket QAR 90 → FREE Offer Period 1 – 31 August 2026 Book on WhatsApp → School is almost back — the fun… Read More Sales & Offers",
+   "description": "Aug 01 – Aug 31, 2026 Back to School Offer Adults Go Free! Bring the whole family to KidzMondo Doha at Mall of Qatar — kids play, parents enter free. Adult Ticket QAR 90 → FREE Offer Period 1 – 31 August 2026 Book on WhatsApp → School is almost back — the fun… Read More",
    "discount_text": "Free",
    "promo_code": null,
    "price": "90",
@@ -1111,8 +1111,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-19",
-   "last_checked_at": "2026-12-19 20:07 AST"
+   "last_seen": "2026-12-20",
+   "last_checked_at": "2026-12-20 00:20 AST"
   },
   "2036dbfb7b6722b1": {
    "store_name": "Mall promotion",
@@ -1193,7 +1193,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "last_checked_at": "2026-12-19 15:10 AST"
   },
   "088583b9029d3f99": {
@@ -1607,6 +1607,14 @@
    "confidence": 0.9,
    "method": "rule",
    "needs_review": false
+  },
+  "860556d94a6ce1841aa3": {
+   "category": "Other",
+   "subcategory": "Uncategorized",
+   "tags": [],
+   "confidence": 0.15,
+   "method": "rule",
+   "needs_review": true
   }
  }
 }
