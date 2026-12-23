@@ -2,7 +2,7 @@
  "version": 2,
  "pages": {
   "https://www.mallofqatar.com.qa/en/whats-new": {
-   "hash": "1421b978634fbdf34787107ed7e3d71360c39c5e",
+   "hash": "9bc809c59861dbdae1f919c226dc06c1976530fa",
    "offer_ids": [
     "89672afb9a708c28",
     "99176b60e6b9ffa4",
@@ -15,7 +15,7 @@
    ]
   },
   "https://mallofqatar.com.qa/en/events/Gear-Up-Win": {
-   "hash": "7edff0ca7708f00ab16431ef94fea381c7eff9c5",
+   "hash": "779e48f1050bec9012e6c951c0df4f500d1a541c",
    "offer_ids": [
     "d11212d810a95b66",
     "f0f3f198817ae60c",
@@ -39,9 +39,9 @@
    "offer_ids": []
   },
   "https://www.placevendomeqatar.com/en": {
-   "hash": "e57835ecf2be85a72ee5ac9a955ed3fc8dd5dcb2",
+   "hash": "b3e09b6369f8f95a2be1a33637ba63751f8514bd",
    "offer_ids": [
-    "4582288a73e524dd"
+    "1251d6bc3861c8a7"
    ]
   },
   "http://tawarmall.qa/": {
@@ -89,8 +89,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "f0f3f198817ae60c": {
    "store_name": "Mall promotion",
@@ -127,8 +127,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "60bf3d430f9a6514": {
    "store_name": "Mall promotion",
@@ -165,8 +165,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "a7af6d42c86b084b": {
    "store_name": "Mall promotion",
@@ -203,8 +203,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "9232a6df4f30024d": {
    "store_name": "Mall promotion",
@@ -241,8 +241,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "39638268d5ba745f": {
    "store_name": "Mall promotion",
@@ -279,8 +279,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "b41765aa0f77707d": {
    "store_name": "Mall promotion",
@@ -317,8 +317,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "4b55bc09b1acae73": {
    "store_name": "Mall promotion",
@@ -355,8 +355,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "bfde9fa5e87df317": {
    "store_name": "Carrefour",
@@ -393,8 +393,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "f148102bc4f52b71": {
    "store_name": "Carrefour",
@@ -431,8 +431,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "d3d1ae2c1a14b6f9": {
    "store_name": "Mall promotion",
@@ -469,8 +469,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "990dda28436e9186": {
    "store_name": "Mall promotion",
@@ -507,8 +507,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "46f607e4520da517": {
    "store_name": "Mall promotion",
@@ -545,8 +545,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "c7f71e29e4e06710": {
    "store_name": "Mall promotion",
@@ -583,8 +583,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "5ac0b6cff221cb56": {
    "store_name": "Carrefour",
@@ -621,8 +621,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "65d4d61cd4846868": {
    "store_name": "Mall promotion",
@@ -660,7 +660,7 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "last_checked_at": "2026-12-02 05:33 AST"
   },
   "4582288a73e524dd": {
@@ -824,8 +824,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "99176b60e6b9ffa4": {
    "store_name": "Mall promotion",
@@ -865,8 +865,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "c46f0941d653cbeb": {
    "store_name": "Mall promotion",
@@ -906,8 +906,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "436b46e97e7003b5": {
    "store_name": "Mall promotion",
@@ -947,8 +947,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "bdc22bd9885b0e98": {
    "store_name": "Mall promotion",
@@ -988,8 +988,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "4d6b9a5d82480619": {
    "store_name": "Mall promotion",
@@ -1029,8 +1029,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "e92046b45934e0df": {
    "store_name": "Mall promotion",
@@ -1070,8 +1070,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "0996925c143a3fa7": {
    "store_name": "Mall promotion",
@@ -1111,8 +1111,8 @@
    "locked_fields": [],
    "verification": "auto_extracted",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23",
-   "last_checked_at": "2026-12-23 16:51 AST"
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   },
   "2036dbfb7b6722b1": {
    "store_name": "Mall promotion",
@@ -1236,6 +1236,47 @@
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "last_checked_at": "2026-12-18 08:25 AST"
+  },
+  "1251d6bc3861c8a7": {
+   "store_name": "Mall promotion",
+   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happiness Where time stands still and the world spa",
+   "title_ar": null,
+   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A Destination filled with Joy and happiness Where t",
+   "discount_text": "0 %",
+   "promo_code": null,
+   "price": null,
+   "image": null,
+   "products": [
+    "Shopping Mall",
+    "Doha",
+    "Qatar",
+    "Place",
+    "Guest Information"
+   ],
+   "has_terms": false,
+   "category": "Beauty",
+   "subcategory": "Skincare",
+   "tags": [],
+   "category_confidence": 0.9,
+   "needs_review": false,
+   "category_method": "rule",
+   "start_date": null,
+   "end_date": null,
+   "language": "ar",
+   "source_url": "https://www.placevendomeqatar.com/en",
+   "id": "1251d6bc3861c8a7",
+   "mall_id": "place-vendome",
+   "mall_name": "Place Vendôme Qatar",
+   "seen_sources": [
+    "https://www.placevendomeqatar.com/en"
+   ],
+   "origin": "local_extractor",
+   "fingerprint": "22edcc6261278a71",
+   "locked_fields": [],
+   "verification": "auto_extracted",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "last_checked_at": "2026-12-24 02:00 AST"
   }
  },
  "classifications": {
@@ -1574,6 +1615,14 @@
    "confidence": 0.15,
    "method": "rule",
    "needs_review": true
+  },
+  "79135d40afbe07e292aa": {
+   "category": "Beauty",
+   "subcategory": "Skincare",
+   "tags": [],
+   "confidence": 0.9,
+   "method": "rule",
+   "needs_review": false
   }
  }
 }
