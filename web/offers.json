@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29 22:59 AST",
+ "updated": "2026-12-30 09:31 AST",
  "timezone": "Asia/Qatar",
  "status": [
   {
    "id": "mall-of-qatar",
-   "checked_at": "2026-12-29 22:59 AST",
+   "checked_at": "2026-12-30 09:31 AST",
    "sources": [
     {
      "title": "www.mallofqatar.com.qa/en/whats-new",
@@ -20,7 +20,7 @@
   },
   {
    "id": "doha-festival-city",
-   "checked_at": "2026-12-29 22:59 AST",
+   "checked_at": "2026-12-30 09:31 AST",
    "sources": [
     {
      "title": "www.dohafestivalcity.com/home/whats-on/offers",
@@ -31,7 +31,7 @@
   },
   {
    "id": "place-vendome",
-   "checked_at": "2026-12-29 22:59 AST",
+   "checked_at": "2026-12-30 09:31 AST",
    "sources": [
     {
      "title": "www.placevendomeqatar.com/en",
@@ -42,17 +42,17 @@
   },
   {
    "id": "villaggio",
-   "checked_at": "2026-12-29 22:59 AST",
+   "checked_at": "2026-12-30 09:31 AST",
    "sources": []
   },
   {
    "id": "city-center",
-   "checked_at": "2026-12-29 22:59 AST",
+   "checked_at": "2026-12-30 09:31 AST",
    "sources": []
   },
   {
    "id": "ezdan-mall",
-   "checked_at": "2026-12-29 22:59 AST",
+   "checked_at": "2026-12-30 09:31 AST",
    "sources": [
     {
      "title": "gharrafa.ezdanmall.qa/promotions",
@@ -73,12 +73,12 @@
   },
   {
    "id": "lagoona-mall",
-   "checked_at": "2026-12-29 22:59 AST",
+   "checked_at": "2026-12-30 09:31 AST",
    "sources": []
   },
   {
    "id": "tawar-mall",
-   "checked_at": "2026-12-29 22:59 AST",
+   "checked_at": "2026-12-30 09:31 AST",
    "sources": [
     {
      "title": "tawarmall.qa/",
@@ -744,44 +744,6 @@
    "origin": "local_extractor"
   },
   {
-   "id": "e3a5214c4de9061e",
-   "mall_id": "place-vendome",
-   "store_name": "Mall promotion",
-   "mall_name": "Place Vendôme Qatar",
-   "title": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 10 am to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happiness Where time",
-   "title_ar": null,
-   "description": "Shopping Mall in Doha, Qatar | Place Vendôme Opening Soon – 10 am to 12 am Guest Information العربية Loading 0 % SCROLL DOWN A Destination filled with Joy and happiness Where time stands still and the world sparkles When Beauty Blossoms Inside Out Luxury for those who define it A Destination filled",
-   "discount_text": "0 %",
-   "promo_code": null,
-   "price": null,
-   "image": null,
-   "products": [
-    "Shopping Mall",
-    "Doha",
-    "Qatar",
-    "Place",
-    "Opening Soon"
-   ],
-   "has_terms": false,
-   "category": "Beauty",
-   "subcategory": "Skincare",
-   "tags": [],
-   "category_confidence": 0.9,
-   "needs_review": false,
-   "category_method": "rule",
-   "verification": "auto_extracted",
-   "last_checked_at": "2026-12-19 08:14 AST",
-   "start_date": null,
-   "end_date": null,
-   "first_seen": "2026-11-26",
-   "source_url": "https://www.placevendomeqatar.com/en",
-   "seen_sources": [
-    "https://www.placevendomeqatar.com/en"
-   ],
-   "language": "ar",
-   "origin": "local_extractor"
-  },
-  {
    "id": "89672afb9a708c28",
    "mall_id": "mall-of-qatar",
    "store_name": "Mall promotion",
@@ -1075,44 +1037,6 @@
    "category_method": "rule",
    "verification": "auto_extracted",
    "last_checked_at": "2026-12-29 22:59 AST",
-   "start_date": null,
-   "end_date": null,
-   "first_seen": "2026-12-08",
-   "source_url": "https://www.mallofqatar.com.qa/en/whats-new",
-   "seen_sources": [
-    "https://www.mallofqatar.com.qa/en/whats-new"
-   ],
-   "language": "en",
-   "origin": "local_extractor"
-  },
-  {
-   "id": "2036dbfb7b6722b1",
-   "mall_id": "mall-of-qatar",
-   "store_name": "Mall promotion",
-   "mall_name": "Mall of Qatar",
-   "title": "Jul 23 – Aug 01, 2026 Mall of Qatar Presents Into The Jungle Show An Immersive Forest Experience for the Whole Family July 23 – August 1, 2026 🕐 5:30 • 7:00 • 8:30 PM 📍 Oasis Stage",
-   "title_ar": null,
-   "description": "Jul 23 – Aug 01, 2026 Mall of Qatar Presents Into The Jungle Show An Immersive Forest Experience for the Whole Family July 23 – August 1, 2026 🕐 5:30 • 7:00 • 8:30 PM 📍 Oasis Stage 🎟️ Free Admission Step Into the Wild A Mystical Rainforest, Right in the… Read More",
-   "discount_text": "Free",
-   "promo_code": null,
-   "price": null,
-   "image": null,
-   "products": [
-    "Jul",
-    "Aug",
-    "Mall",
-    "Qatar Presents Into The",
-    "Jungle Show An Immersive"
-   ],
-   "has_terms": false,
-   "category": "Other",
-   "subcategory": "Uncategorized",
-   "tags": [],
-   "category_confidence": 0.15,
-   "needs_review": true,
-   "category_method": "rule",
-   "verification": "auto_extracted",
-   "last_checked_at": "2026-12-19 08:14 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
