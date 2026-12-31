@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31 09:24 AST",
+ "updated": "2026-12-31 22:52 AST",
  "timezone": "Asia/Qatar",
  "status": [
   {
    "id": "mall-of-qatar",
-   "checked_at": "2026-12-31 09:24 AST",
+   "checked_at": "2026-12-31 22:52 AST",
    "sources": [
     {
      "title": "www.mallofqatar.com.qa/en/whats-new",
@@ -20,7 +20,7 @@
   },
   {
    "id": "doha-festival-city",
-   "checked_at": "2026-12-31 09:24 AST",
+   "checked_at": "2026-12-31 22:52 AST",
    "sources": [
     {
      "title": "www.dohafestivalcity.com/home/whats-on/offers",
@@ -31,7 +31,7 @@
   },
   {
    "id": "place-vendome",
-   "checked_at": "2026-12-31 09:24 AST",
+   "checked_at": "2026-12-31 22:52 AST",
    "sources": [
     {
      "title": "www.placevendomeqatar.com/en",
@@ -42,43 +42,27 @@
   },
   {
    "id": "villaggio",
-   "checked_at": "2026-12-31 09:24 AST",
+   "checked_at": "2026-12-31 22:52 AST",
    "sources": []
   },
   {
    "id": "city-center",
-   "checked_at": "2026-12-31 09:24 AST",
+   "checked_at": "2026-12-31 22:52 AST",
    "sources": []
   },
   {
    "id": "ezdan-mall",
-   "checked_at": "2026-12-31 09:24 AST",
-   "sources": [
-    {
-     "title": "gharrafa.ezdanmall.qa/promotions",
-     "url": "https://gharrafa.ezdanmall.qa/promotions",
-     "rendered": false
-    },
-    {
-     "title": "wakra.ezdanmall.qa/promotions",
-     "url": "https://wakra.ezdanmall.qa/promotions",
-     "rendered": false
-    },
-    {
-     "title": "wukair.ezdanmall.qa/promotions",
-     "url": "https://wukair.ezdanmall.qa/promotions",
-     "rendered": false
-    }
-   ]
+   "checked_at": "2026-12-31 22:52 AST",
+   "sources": []
   },
   {
    "id": "lagoona-mall",
-   "checked_at": "2026-12-31 09:24 AST",
+   "checked_at": "2026-12-31 22:52 AST",
    "sources": []
   },
   {
    "id": "tawar-mall",
-   "checked_at": "2026-12-31 09:24 AST",
+   "checked_at": "2026-12-31 22:52 AST",
    "sources": [
     {
      "title": "tawarmall.qa/",
@@ -98,6 +82,21 @@
    "mall": "city-center",
    "url": "https://citycenterdoha.com/brands-for-less/",
    "error": "robots.txt disallowed this URL"
+  },
+  {
+   "mall": "ezdan-mall",
+   "url": "https://gharrafa.ezdanmall.qa/promotions",
+   "error": "502 Server Error: Bad Gateway for url: https://gharrafa.ezdanmall.qa/promotions"
+  },
+  {
+   "mall": "ezdan-mall",
+   "url": "https://wakra.ezdanmall.qa/promotions",
+   "error": "502 Server Error: Bad Gateway for url: https://wakra.ezdanmall.qa/promotions"
+  },
+  {
+   "mall": "ezdan-mall",
+   "url": "https://wukair.ezdanmall.qa/promotions",
+   "error": "502 Server Error: Bad Gateway for url: https://wukair.ezdanmall.qa/promotions"
   },
   {
    "mall": "lagoona-mall",
@@ -130,7 +129,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -165,7 +164,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -200,7 +199,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -235,7 +234,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -270,7 +269,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -305,7 +304,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -340,7 +339,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -375,7 +374,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -410,7 +409,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -445,7 +444,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -480,7 +479,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -515,7 +514,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -550,7 +549,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -585,7 +584,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -620,7 +619,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-10-15",
@@ -770,7 +769,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -808,7 +807,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -846,7 +845,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -884,7 +883,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -922,7 +921,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
@@ -960,7 +959,7 @@
    "needs_review": true,
    "category_method": "rule",
    "verification": "auto_extracted",
-   "last_checked_at": "2026-12-31 09:24 AST",
+   "last_checked_at": "2026-12-31 22:52 AST",
    "start_date": null,
    "end_date": null,
    "first_seen": "2026-12-08",
